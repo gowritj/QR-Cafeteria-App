@@ -1,0 +1,1 @@
+{"private":true,"main":"lib/index.js","engines":{"node":"22"},"scripts":{"build":"tsc index.ts --outDir lib --target es2022 --module commonjs --skipLibCheck"},"dependencies":{"firebase-admin":"^13","firebase-functions":"^6"},"devDependencies":{"typescript":"^5","prettier":"^3"}}

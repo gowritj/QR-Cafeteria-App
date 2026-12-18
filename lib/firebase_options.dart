@@ -25,15 +25,9 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -58,18 +52,39 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyCJ49VceL_XrwgN_8xondbgyvjMGiG9i7w',
-    appId: '1:340270248548:android:029985afcac89983c12571',
+    appId: '1:340270248548:android:e5a1638bc1af4820c12571',
     messagingSenderId: '340270248548',
     projectId: 'qrcaffeteria',
     storageBucket: 'qrcaffeteria.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyBsG4tx1SziYkEcWEXilof2dWneHBNT3K4',
+    appId: '1:340270248548:ios:df3770401bc468cac12571',
+    messagingSenderId: '340270248548',
+    projectId: 'qrcaffeteria',
+    storageBucket: 'qrcaffeteria.firebasestorage.app',
+    iosClientId:
+        '340270248548-ghkva8vp651btcd28icju32an82bufc5.apps.googleusercontent.com',
+    iosBundleId: 'com.scandine.app',
+  );
+  static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBsG4tx1SziYkEcWEXilof2dWneHBNT3K4',
     appId: '1:340270248548:ios:dfa60352ddc23c66c12571',
     messagingSenderId: '340270248548',
     projectId: 'qrcaffeteria',
     storageBucket: 'qrcaffeteria.firebasestorage.app',
+    iosClientId:
+        '340270248548-bfs4k0ihkheeghqs6a86bob20tmr8tnn.apps.googleusercontent.com',
     iosBundleId: 'com.example.module',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyA-iUxdBB0YXZ8VqQDVwz5ld43duWB_-qY',
+    appId: '1:340270248548:web:1c44d7bd7e2c3770c12571',
+    messagingSenderId: '340270248548',
+    projectId: 'qrcaffeteria',
+    authDomain: 'qrcaffeteria.firebaseapp.com',
+    storageBucket: 'qrcaffeteria.firebasestorage.app',
+    measurementId: 'G-PNL2VRN1KM',
   );
 }
